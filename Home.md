@@ -21,8 +21,8 @@ to /data/data/io.tempage.dorynode/files/bin
 
 * git
 from 
-https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_dorynode/git
-https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_dorynode/git-remote-http
+https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_for_dorynode/git
+https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_for_dorynode/git-remote-http
 to /data/data/io.tempage.dorynode/files/bin
 
 symbolic-link
