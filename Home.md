@@ -1,6 +1,6 @@
 WIP - 32bit, api 24
 ```
-* openssl
+* openssl : api 21
 from
 https://dorynode.firebaseapp.com/openssl_v1.1.1a_arm_release/libcrypto.so.1.1
 https://dorynode.firebaseapp.com/openssl_v1.1.1a_arm_release/libssl.so.1.1
@@ -9,7 +9,7 @@ to /data/data/io.tempage.dorynode/files/usr/lib
 from https://dorynode.firebaseapp.com/openssl_v1.1.1a_arm_release/openssl
 to /data/data/io.tempage.dorynode/files/bin
 
-* curl
+* curl : api 21
 from https://dorynode.firebaseapp.com/curl_v7.64.0_arm_release/libcurl.so
 to /data/data/io.tempage.dorynode/files/usr/lib
 
@@ -21,8 +21,8 @@ to /data/data/io.tempage.dorynode/files/bin
 
 * git
 from 
-https://dorynode.firebaseapp.com/git_v2.20.1_arm_release/git
-https://dorynode.firebaseapp.com/git_v2.20.1_arm_release/git-remote-http
+https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_dorynode/git
+https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_dorynode/git-remote-http
 to /data/data/io.tempage.dorynode/files/bin
 
 symbolic-link
