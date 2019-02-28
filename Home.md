@@ -25,8 +25,9 @@ https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_for_dorynode/git
 https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_for_dorynode/git-remote-http
 to /data/data/io.tempage.dorynode/files/bin
 
-symbolic-link
-ln -s git-remote-http git-remote-https
+symbolic link
+/system/bin/ln -s git-remote-http git-remote-https
+/system/bin/ln -s git-remote-http git-remote-ftp
 
 * sshd : api 24
 from
@@ -36,18 +37,19 @@ https://dorynode.firebaseapp.com/openssh_v7.9p1_arm_release_for_dorynode/scp
 https://dorynode.firebaseapp.com/openssh_v7.9p1_arm_release_for_dorynode/sshd
 to /data/data/io.tempage.dorynode/files/bin
 
-touch /data/data/io.tempage.dorynode/files/etc/ssh/sshd_config
-key-gen
-key-gen -A
+dory$ touch /data/data/io.tempage.dorynode/files/etc/ssh/sshd_config
+dory$ key-gen
+dory$ key-gen -A
 
-from remote:~/.ssh/id_rsa.pub
+remote$ cat ~/.ssh/id_rsa.pub
 to /data/data/io.tempage.dorynode/app_HOME/.ssh/authorized_keys
 
-whoami -> dory's id
-sshd -r -p 2222
+dory$ /system/bin/whoami # dory's id
+dory$ sshd -r -p 2222
+
+remote$ ssh <dory's id>@ip -p 2222
+
 # debug
 ## sshd -r -p 2222 -ddd -E log
 ## tail -f log
-
-ssh <dory's id>@ip -p 2222
 ```
