@@ -1,4 +1,4 @@
-WIP - 32bit, api 24
+WIP - 32bit
 ```
 * openssl : api 21
 from
@@ -10,16 +10,16 @@ from https://dorynode.firebaseapp.com/openssl_v1.1.1a_arm_release/openssl
 to /data/data/io.tempage.dorynode/files/bin
 
 * curl : api 21
-from https://dorynode.firebaseapp.com/curl_v7.64.0_arm_release/libcurl.so
+from https://dorynode.firebaseapp.com/curl_v7.64.0_arm_release_for_dorynode/libcurl.so
 to /data/data/io.tempage.dorynode/files/usr/lib
 
-from https://dorynode.firebaseapp.com/curl_v7.64.0_arm_release/curl
+from https://dorynode.firebaseapp.com/curl_v7.64.0_arm_release_for_dorynode/curl
 to /data/data/io.tempage.dorynode/files/bin
 
 from https://curl.haxx.se/ca/cacert.pem
-to /data/data/io.tempage.dorynode/files/bin
+to /data/data/io.tempage.dorynode/files/etc/ssl/
 
-* git
+* git : android 21
 from 
 https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_for_dorynode/git
 https://dorynode.firebaseapp.com/git_v2.20.1_arm_release_for_dorynode/git-remote-http
@@ -28,7 +28,7 @@ to /data/data/io.tempage.dorynode/files/bin
 symbolic-link
 ln -s git-remote-http git-remote-https
 
-* sshd
+* sshd : api 24
 from
 https://dorynode.firebaseapp.com/openssh_v7.9p1_arm_release_for_dorynode/ssh
 https://dorynode.firebaseapp.com/openssh_v7.9p1_arm_release_for_dorynode/ssh-keygen
