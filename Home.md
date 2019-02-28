@@ -1,4 +1,4 @@
-WIP
+WIP - 32bit, api 24
 ```
 * openssl
 from
@@ -44,7 +44,10 @@ from remote:~/.ssh/id_rsa.pub
 to /data/data/io.tempage.dorynode/app_HOME/.ssh/authorized_keys
 
 whoami -> dory's id
-sshd -r -P 2222
+sshd -r -p 2222
+# debug
+## sshd -r -p 2222 -ddd -E log
+## tail -f log
 
 ssh <dory's id>@ip -p 2222
 ```
